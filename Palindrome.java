@@ -15,7 +15,7 @@ public class Palindrome {
 				n=n/10;
 				
 			}
-			if(n==r) {
+			if(n==n) {
 				System.out.println("It is a Palindrome Number");
 			}
 			else {
@@ -24,3 +24,4 @@ public class Palindrome {
 	}
 
 }
+
